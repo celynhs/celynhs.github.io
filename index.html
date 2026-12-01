@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jocelin Helsa · Data Analyst</title>
+<meta name="description" content="Jocelin Helsa: KoboToolbox surveys, data cleaning, analysis and dashboards for NGOs and small businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%232b5cff%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2714%27 fill=%27white%27 text-anchor=%27middle%27%3EJH%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Jocelin Helsa · Data Analyst">
+<meta property="og:description" content="KoboToolbox surveys, data cleaning, analysis and dashboards for NGOs and small businesses.">
+
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<nav id="nav"><div class="bar">
+  <a class="brand" href="#top">Jocelin Helsa</a>
+  <div class="links">
+    <a href="#top" data-spy="top">Home</a>
+    <a href="#quiz" data-spy="quiz">Find your service</a>
+    <a href="#ngo" data-spy="ngo">NGO services</a>
+    <a href="#business" data-spy="business">Business services</a>
+    <a class="cta" href="#contact" data-spy="contact">Contact</a>
+  </div>
+</div></nav>
+
+<!-- MAIN -->
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="kicker rv">Data analyst · Surveys · Dashboards</div>
+    <h1><span><i class="rv">Jocelin</i></span><span><i class="rv" style="--d:.08s">Helsa</i></span></h1>
+    <div class="role rv" style="--d:.16s">Data analyst for <em>NGOs</em> and <em>small businesses</em>. I take your data from collection to decision.</div>
+    <p class="bio rv" style="--d:.22s">I handle the whole job: I design the survey or gather your existing exports, build checks that catch errors early, clean and analyse the data, then turn it into a dashboard and a plain-English summary you can act on.</p>
+    <div class="exp rv" style="--d:.26s">
+      <div><b>2 years</b><span>as MEL Coordinator and Data Analyst</span></div>
+      <div><b>End to end</b><span>survey design, cleaning, analysis, dashboards and reports</span></div>
+    </div>
+    <div class="facts rv" style="--d:.28s">
+      <div><small>Email</small><a href="mailto:celinhelsa28@gmail.com">celinhelsa28@gmail.com</a></div>
+      <div><small>Phone</small><b data-phone></b></div>
+      <div><small>Portfolio</small><a href="https://github.com/celynhs/Analytics-Portfolio">github.com/celynhs/Analytics-Portfolio</a></div>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/jocelin-helsa-418092264">jocelin-helsa</a></div>
+    </div>
+    <div class="htools rv" style="--d:.31s">
+      <div><h4>Collect</h4><ul><li>KoboToolbox</li><li>XLSForm</li><li>Skip logic</li><li>Validation</li><li>Sampling</li></ul></div>
+      <div><h4>Clean</h4><ul><li>Excel</li><li>Power Query</li><li>Python pandas</li><li>Apps Script</li></ul></div>
+      <div><h4>Analyse</h4><ul><li>Python</li><li>statsmodels</li><li>Pivot tables</li><li>SQL</li><li>R</li></ul></div>
+      <div><h4>Present</h4><ul><li>Power BI</li><li>DAX</li><li>Looker Studio</li><li>Excel dashboards</li><li>Reports</li></ul></div>
+    </div>
+    <div class="acts rv" style="--d:.36s">
+      <a class="btn primary mag" href="#quiz">Find the right service <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg></a>
+      <a class="btn ghost mag" href="https://github.com/celynhs/Analytics-Portfolio">View GitHub portfolio</a>
+    </div>
+  </div>
+  <div class="visual rv" style="--d:.2s">
+    <div class="frame">
+      <img id="photo" src="images/profile.jpg" alt="Portrait of Jocelin Helsa" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()">
+      <div class="init">JH<small>Add images/profile.jpg</small></div>
+    </div>
+    <div class="caption"><b>Jocelin Helsa</b><span><i></i>Available for new projects</span></div>
+  </div>
+</div></header>
+
+
+<!-- QUIZ -->
+<section class="band quiz" id="quiz"><div class="wrap qgrid">
+  <div class="qhead">
+    <div class="kicker rv">Two questions</div>
+    <h2 class="rv">What do you need help with?</h2>
+    <p class="lead rv">Answer two questions and I'll take you to the samples that match. This form uses skip logic and validation, the same as the surveys I build.</p>
+  </div>
+  <form class="form spot rv" id="quizForm" novalidate>
+    <div class="meter"><span id="stepTxt">Step 1 of 2</span><span class="track"><i id="stepBar" style="width:8%"></i></span></div>
+    <fieldset>
+      <legend>Which describes you?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="who" value="ngo"><span class="dot"></span><span><b>I work at an NGO or nonprofit</b><small>Programmes, grants, funder reports</small></span></label>
+        <label class="choice"><input type="radio" name="who" value="biz"><span class="dot"></span><span><b>I own or run a small business</b><small>Sales, stock, customers, bookings</small></span></label>
+      </div>
+    </fieldset>
+    <div class="q2wrap" id="q2wrap"><div>
+      <fieldset id="q2">
+        <legend>What kind of help do you want?</legend>
+        <p class="hint" id="q2hint">Pick as many as you like.</p>
+        <div class="choices" id="q2choices"></div>
+        <div class="err" id="q2err">Pick at least one option to continue.</div>
+      </fieldset>
+      <div class="qacts"><button class="btn primary mag" type="submit">Show me what fits <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg></button></div>
+    </div></div>
+    <div class="result" id="result" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<!-- NGO -->
+<section class="band chapter" id="ngo"><div class="wrap">
+  <div class="kicker rv">For NGOs and nonprofits</div>
+  <h2 class="rv">From field survey to funder report, in one package.</h2>
+  <p class="lead rv">If your data arrives on paper or in messy spreadsheets and nobody has time to clean it, I set up the whole pipeline: a survey that catches mistakes as they're typed, a cleaning log, the analysis and a dashboard your team can reuse.</p>
+  <div class="picked" id="ngo-picked"></div>
+  <div class="subnav" data-subnav>
+    <span>NGO services</span>
+    <a href="#ngo-offer">Offer</a><a href="#ngo-samples">Samples</a><a href="#ngo-projects">Projects</a><a href="#ngo-contact">Get in touch</a>
+  </div>
+  <div class="offer" id="ngo-offer">
+    <ul class="checks rv">
+      <li data-k="ngo-survey"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>Indicators that match your logframe or your funder's results framework</li>
+      <li data-k="ngo-survey"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>A KoboToolbox survey with skip logic and validation. It works offline on a phone and in any language you need</li>
+      <li data-k="ngo-clean"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>Data cleaning, with a log of every change</li>
+      <li data-k="ngo-summary"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>A findings summary written for your board or funder</li>
+      <li data-k="ngo-dashboard"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>A dashboard showing each indicator against its target</li>
+    </ul>
+    <div class="free rv" style="--d:.1s"><span class="tag">Free first step</span><h3>A one-page indicator draft</h3><p>Your indicators and survey questions, drafted from your public documents. You don't need to send any data.</p></div>
+  </div>
+
+  <div class="sub case" id="ngo-samples">
+    <div class="rail">
+      <div class="subhead" style="display:block"><h3 class="rv">Sample case: a youth training programme</h3></div>
+      <p class="rv">An end-to-end evaluation of a vocational training programme in East Java, built the way I run real projects. The data is synthetic, with the mistakes real field teams make deliberately included.</p>
+      <ol>
+        <li><a href="#ngo-survey" data-k="ngo-survey"><span>01</span>Survey</a></li>
+        <li><a href="#ngo-clean" data-k="ngo-clean"><span>02</span>Data cleaning sheet</a></li>
+        <li><a href="#ngo-summary" data-k="ngo-summary"><span>03</span>Findings summary</a></li>
+        <li><a href="#ngo-dashboard" data-k="ngo-dashboard"><span>04</span>Dashboard</a></li>
+        <li><a href="#ngo-video"><span>05</span>Video walkthrough</a></li>
+      </ol>
+    </div>
+    <div class="panels">
+      <article class="panel spot rv" id="ngo-survey" data-k="ngo-survey">
+        <div class="phead"><div><h4>Survey</h4><p>39 questions in a baseline and endline survey, with skip logic and validation that catch errors as staff type.</p></div><span class="ftype">KoboToolbox form</span></div>
+        <div class="kobo">
+          <div class="kbar"><b>VTP Impact Survey · Endline</b><span>Section 2 of 6</span></div>
+          <div class="kprog"><i style="width:33%"></i></div>
+          <div class="kbody">
+            <div class="mq flag"><label>Respondent ID <em>*</em></label><div class="box">VTP-0O58</div><span class="msg">Format must be VTP- followed by 4 digits</span></div>
+            <div class="mq"><label>Did you complete the training? <em>*</em></label><div class="opts"><i class="on">Yes</i><i>No</i></div></div>
+            <div class="mq skipq"><label>How many sessions did you attend?</label><div class="box">11</div><span class="logic">Shown only when "completed the training" is Yes</span></div>
+            <div class="mq"><label>How confident are you applying for a job? (1 to 4)</label><div class="opts"><i>1</i><i>2</i><i class="on">3</i><i>4</i></div></div>
+          </div>
+        </div>
+        <div class="pfoot"><span>You receive the live form, the XLSForm file and a short guide for field staff.</span><div class="reflinks"><a data-sheet="sheetXlsform" href="https://github.com/celynhs/Impact-evaluation/blob/main/01_VTP_Impact_Survey_XLSForm.xlsx">XLSForm (Google Sheets)</a><a href="https://github.com/celynhs/Impact-evaluation/blob/main/VTP_Questionnaire.pdf">Questionnaire (PDF)</a><a data-kobo href="#">Try the live survey</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="ngo-clean" data-k="ngo-clean">
+        <div class="phead"><div><h4>Data cleaning sheet</h4><p><mark><span data-count="55">0</span> of 391</mark> interviews flagged by 15 automated checks, with every fix logged.</p></div><span class="ftype">Excel workbook</span></div>
+        <div class="sheet">
+          <div class="sbar"><span class="fx">fx</span><span>=IF(LEN(A3)&lt;&gt;8,"ID format","")</span></div>
+          <div class="sgrid"><table>
+            <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>
+            <tbody>
+              <tr class="hdr"><td>1</td><td>Record ID</td><td>Check</td><td>Original</td><td>Corrected</td><td>Action</td></tr>
+              <tr><td>2</td><td>VTP-0112</td><td>Duplicate</td><td>2 submissions</td><td>1 kept</td><td>Kept the complete one</td></tr>
+              <tr><td>3</td><td class="flagc">VTP-0O58</td><td>ID format</td><td>VTP-0O58</td><td>VTP-0058</td><td>Matched to roster</td></tr>
+              <tr><td>4</td><td>VTP-0231</td><td>Interview date</td><td>01/01/2019</td><td>14/03/2025</td><td>From upload time</td></tr>
+              <tr><td>5</td><td>VTP-0307</td><td>Duration</td><td>4 min</td><td></td><td class="flagc">Removed, follow up</td></tr>
+            </tbody>
+          </table></div>
+          <div class="stabs"><span class="on">Cleaning log</span><span>Flags</span><span>Clean data</span><span>Codebook</span></div>
+        </div>
+        <p class="note">Example rows from the synthetic dataset.</p>
+        <div class="pfoot"><span>You receive the cleaned dataset, the cleaning log and the check formulas, so your team can rerun them.</span><div class="reflinks"><a data-sheet="sheetNgoCleaning" href="https://github.com/celynhs/Impact-evaluation/blob/main/02_VTP_Data_Cleaning_Template.xlsx">Cleaning log (Google Sheets)</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="ngo-summary" data-k="ngo-summary">
+        <div class="phead"><div><h4>Findings summary</h4><p>A short report in plain language for the programme team, board and funder.</p></div><span class="ftype">PDF report</span></div>
+        <div class="doc">
+          <div class="dtop"><small>Summary report · Endline</small><h5>Youth vocational training programme: impact evaluation</h5></div>
+          <div class="dsec"><h6>Key findings</h6>
+            <div class="dstats">
+              <div><b>+<span data-count="0.44" data-dec="2">0.00</span></b><span>points gained in life skills by trained youth compared with the waitlist group (1 to 4 scale, 95% CI 0.36 to 0.52)</span></div>
+              <div><b><span data-count="391">0</span></b><span>interviews cleaned and analysed across baseline and endline</span></div>
+            </div>
+          </div>
+          <div class="dsec"><h6>Data quality</h6><p style="font-size:14px;color:#2a3146;margin:0">55 of 391 interviews were flagged by 15 automated checks (duplicates, mistyped IDs, a wrong tablet date and one fabricated interview) and resolved before analysis.</p></div>
+        </div>
+        <div class="pfoot"><span>You receive the report as a PDF and an editable Word file.</span><div class="reflinks"><a href="https://github.com/celynhs/Impact-evaluation/blob/main/VTP_Impact_Evaluation_Summary_Report.pdf">Full summary report (PDF)</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="ngo-dashboard" data-k="ngo-dashboard">
+        <div class="phead"><div><h4>Dashboard</h4><p>The dashboard the programme team used to see results by group and indicator.</p></div><span class="ftype">Looker Studio dashboard</span></div>
+        <div class="shot"><img src="images/ngo-dashboard.png" alt="M&amp;E dashboard showing indicator results by group"></div>
+        <div class="pfoot"><span>You receive a live dashboard connected to your data, plus a 15-minute handover.</span><div class="reflinks"><a data-live="dashNgo" href="https://datastudio.google.com/reporting/2a117445-3711-4fa5-bf32-c86fd1e6af35">Open the live dashboard (Looker Studio)</a><a href="https://github.com/celynhs/Impact-evaluation">Full project on GitHub</a></div></div>
+      </article>
+
+      <article class="panel spot loom rv" id="ngo-video" data-loom="ngo">
+        <div><span class="play" aria-hidden="true"></span><div><h4>Video walkthrough</h4><p style="margin:0;color:var(--soft)">A 2-minute Loom video of this case, from survey to dashboard.</p></div></div>
+        <a class="btn ghost" data-loom-link href="#">Watch on Loom</a>
+      </article>
+    </div>
+  </div>
+
+  <div class="sub" id="ngo-projects">
+    <div class="subhead rv"><h3>Projects I've worked on</h3><p>Professional work at a research consultancy and its partner NGO. Client names are withheld.</p></div>
+    <div class="rows">
+      <div class="row rv"><b>Impact evaluation</b><span>Baseline and endline surveys, comparison groups and outcome analysis for education and livelihood programmes</span><em></em></div>
+      <div class="row rv"><b>MEL framework</b><span>Theory of change, logframe and indicator design for an agriculture programme with an international NGO</span><em></em></div>
+      <div class="row rv"><b>MEL and MIS support</b><span>Data aggregators and pipelines that turn field data into regular organisation reports</span><em></em></div>
+      <div class="row rv"><b>Feasibility and market research</b><span>Sampling, survey tools and analysis for aquaculture and plastic waste management projects</span><em></em></div>
+      <div class="row rv"><b>Field data validation</b><span>Kobo checks, Python and Excel error scripts, spot checks and enumerator follow-up</span><em></em></div>
+      <a class="row rv" href="https://github.com/celynhs/Impact-evaluation"><b>Youth training evaluation</b><span>The sample case below, published with synthetic data</span><em>View on GitHub</em></a>
+    </div>
+  </div>
+
+  <div class="deal" id="ngo-contact">
+    <div class="up rv">
+      <h3>Order through Upwork</h3>
+      <p>A fixed-price package: you see the cost upfront, and Upwork holds your payment until the work is done.</p>
+      <a class="btn light mag side" href="https://www.upwork.com/services/product/development-it-a-kobotoolbox-survey-with-validation-and-an-m-e-dashboard-2117463321510588406?ref=project_share">View the NGO package <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a>
+    </div>
+    <div class="me spot rv" style="--d:.08s">
+      <h3>Or talk to me directly</h3>
+      <p>Prefer to agree a custom scope? Get in touch.</p>
+      <dl><dt>Email</dt><dd><a href="mailto:celinhelsa28@gmail.com">celinhelsa28@gmail.com</a></dd><dt>Phone</dt><dd data-phone></dd></dl>
+      <a class="btn wa mag" data-wa href="#">Message me on WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- BUSINESS -->
+<section class="band chapter alt" id="business"><div class="wrap">
+  <div class="kicker rv">For small businesses</div>
+  <h2 class="rv">See what actually makes you money.</h2>
+  <p class="lead rv">Your numbers sit in the POS, Shopify, Xero and a few spreadsheets. I clean and combine them into one dashboard and a short summary of what to do next.</p>
+  <div class="picked" id="biz-picked"></div>
+  <div class="subnav" data-subnav>
+    <span>Business services</span>
+    <a href="#biz-offer">Offer</a><a href="#biz-samples">Samples</a><a href="#biz-projects">Projects</a><a href="#biz-contact">Get in touch</a>
+  </div>
+  <div class="offer" id="biz-offer">
+    <ul class="checks rv">
+      <li data-k="biz-clean"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>Your existing exports (POS, Xero, Shopify, bookings) cleaned and combined</li>
+      <li data-k="biz-dashboard"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>One dashboard in Power BI or Excel that updates when you add new data</li>
+      <li data-k="biz-dashboard"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>Sales, margin, stock and busy times by product and location</li>
+      <li data-k="biz-excel"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>An Excel analysis with the answers to your questions</li>
+      <li data-k="biz-excel"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10.5 4 4 8-9"/></svg>A short plain-English summary of what the numbers mean for your business</li>
+    </ul>
+    <div class="free rv" style="--d:.1s"><span class="tag">Free first step</span><h3>A data health check</h3><p>Send one export with customer names removed, and get 3 findings plus a preview of your dashboard.</p></div>
+  </div>
+
+  <div class="sub case" id="biz-samples">
+    <div class="rail">
+      <div class="subhead" style="display:block"><h3 class="rv">Sample case: an online store's sales</h3></div>
+      <p class="rv">50,000 orders from an online electronics retailer, January 2024 to June 2026, cleaned, reconciled and analysed. Public dataset, not a client.</p>
+      <ol>
+        <li><a href="#biz-clean" data-k="biz-clean"><span>01</span>Data cleaning sheet</a></li>
+        <li><a href="#biz-excel" data-k="biz-excel"><span>02</span>Excel analysis result</a></li>
+        <li><a href="#biz-summary" data-k="biz-excel"><span>03</span>Findings summary</a></li>
+        <li><a href="#biz-dashboard" data-k="biz-dashboard"><span>04</span>Dashboard</a></li>
+        <li><a href="#biz-video"><span>05</span>Video walkthrough</a></li>
+      </ol>
+    </div>
+    <div class="panels">
+      <article class="panel spot rv" id="biz-clean" data-k="biz-clean">
+        <div class="phead"><div><h4>Data cleaning sheet</h4><p>Four raw tables checked, fixed and merged into one clean dataset of 49,975 orders. Every issue and action is logged.</p></div><span class="ftype">Cleaning log</span></div>
+        <div class="sheet">
+          <div class="sgrid"><table>
+            <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+            <tbody>
+              <tr class="hdr"><td>1</td><td>Table</td><td>Issue</td><td class="n">Rows</td><td>Action</td></tr>
+              <tr><td>2</td><td>Orders</td><td>Exact duplicate rows</td><td class="n">120</td><td>Removed</td></tr>
+              <tr><td>3</td><td>Orders</td><td>Missing discount</td><td class="n">221</td><td>Set to 0%</td></tr>
+              <tr><td>4</td><td>Orders</td><td>Missing quantity</td><td class="n flagc">80</td><td>Flagged, excluded from revenue</td></tr>
+              <tr><td>5</td><td>Orders</td><td>Zero or negative quantity</td><td class="n">25</td><td>Removed</td></tr>
+              <tr><td>6</td><td>Customers</td><td>City spelling variants</td><td class="n">110</td><td>Standardised</td></tr>
+              <tr><td>7</td><td>Orders + payments</td><td>Order and payment status disagree</td><td class="n flagc">6,945</td><td>Revenue counted only when Completed and Paid</td></tr>
+            </tbody>
+          </table></div>
+          <div class="stabs"><span class="on">Issues and actions</span><span>Data quality findings</span><span>Clean data</span></div>
+        </div>
+        <div class="pfoot"><span>You receive the cleaned, combined data and a log of every fix.</span><div class="reflinks"><a href="https://github.com/celynhs/Sales-Analysis#data-cleaning-and-validation">Full cleaning results</a><a href="https://github.com/celynhs/Sales-Analysis/blob/main/E_commerce_Sales_Analysis.ipynb">Cleaning code (Python notebook)</a><a data-sheet="sheetNgoCleaning" href="https://github.com/celynhs/Impact-evaluation/blob/main/02_VTP_Data_Cleaning_Template.xlsx">Example Excel cleaning log</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="biz-excel" data-k="biz-excel">
+        <div class="phead"><div><h4>Excel analysis result</h4><p>The owner's questions answered in one workbook. Every answer is a formula linked to the clean data, so it updates when new orders are added.</p></div><span class="ftype">Excel / Google Sheets</span></div>
+        <div class="sheet">
+          <div class="sbar"><span class="fx">fx</span><span>=SUMIFS(Data!S:S, Data!C:C, A5)</span></div>
+          <div class="sgrid"><table>
+            <thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead>
+            <tbody>
+              <tr class="hdr"><td>1</td><td>Question</td><td class="n">Answer</td><td>Sheet</td></tr>
+              <tr><td>2</td><td>Avg monthly revenue before Feb 2026</td><td class="n">105,347</td><td>Monthly</td></tr>
+              <tr><td>3</td><td>Avg monthly revenue since Feb 2026</td><td class="n">71,287</td><td>Monthly</td></tr>
+              <tr><td>4</td><td>Change in monthly revenue</td><td class="n flagc">−32.3%</td><td>Monthly</td></tr>
+              <tr><td>5</td><td>Share of revenue from Electronics</td><td class="n">50.6%</td><td>Category</td></tr>
+              <tr><td>6</td><td>Potential revenue lost</td><td class="n flagc">504,367</td><td>Leakage</td></tr>
+              <tr><td>7</td><td>Orders where a refund may be owed</td><td class="n">3,711</td><td>Leakage</td></tr>
+              <tr><td>8</td><td>Share of orders discounted</td><td class="n">64.7%</td><td>Discounts</td></tr>
+              <tr><td>9</td><td>Discount given away</td><td class="n">246,212</td><td>Discounts</td></tr>
+            </tbody>
+          </table></div>
+          <div class="stabs"><span class="on">Summary</span><span>Monthly</span><span>Category</span><span>Leakage</span><span>Discounts</span><span>Data</span></div>
+        </div>
+        <div class="pfoot"><span>You receive the workbook with each analysis on its own sheet, plus charts.</span><div class="reflinks"><a data-sheet="sheetBizAnalysis" href="files/Sales_Analysis_Sample.xlsx">Open the full workbook</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="biz-summary" data-k="biz-excel">
+        <div class="phead"><div><h4>Findings summary</h4><p>One page that tells the owner what happened and what to do next.</p></div><span class="ftype">PDF summary</span></div>
+        <div class="doc">
+          <div class="dtop"><small>Sales review · January 2024 to June 2026</small><h5>What's driving revenue, and where it's leaking</h5></div>
+          <div class="dsec"><h6>Key findings</h6>
+            <div class="dstats three">
+              <div><b>−<span data-count="32">0</span>%</b><span>revenue from February 2026, across all segments, after holding at about 105K a month</span></div>
+              <div><b><span data-count="65">0</span>%</b><span>of orders were discounted, with no evidence that discounts increased purchases</span></div>
+              <div><b><span data-count="14.4" data-dec="1">0.0</span>%</b><span>of potential revenue lost, mostly from order and payment record mismatches</span></div>
+            </div>
+          </div>
+          <div class="dsec"><h6>Suggested next steps</h6><ol class="dtoc"><li>Confirm the February 2026 drop with the data team</li><li>Fix order and payment reconciliation, starting with the 3,711 possible refunds</li><li>Win back high-value customers who have gone quiet</li><li>Reduce blanket discounting, tested with an A/B test</li></ol></div>
+        </div>
+        <div class="pfoot"><span>You receive the summary as a PDF, ready to share.</span><div class="reflinks"><a href="https://github.com/celynhs/Sales-Analysis/blob/main/README.md#findings">Full findings</a></div></div>
+      </article>
+
+      <article class="panel spot rv" id="biz-dashboard" data-k="biz-dashboard">
+        <div class="phead"><div><h4>Dashboard</h4><p>Three pages: revenue, products and customers, then leakage and discounts. Use the page buttons to switch.</p></div><span class="ftype">3-page dashboard</span></div>
+        <div class="pbi" id="pbi">
+          <div class="ptop">
+            <div><b>Sales dashboard</b><small>Online electronics store · Jan 2024 to Jun 2026</small></div>
+            <div class="seg" role="tablist" aria-label="Dashboard pages">
+              <button type="button" role="tab" data-page="1" class="on" aria-selected="true">1 · Revenue</button><button type="button" role="tab" data-page="2" aria-selected="false">2 · Products &amp; customers</button><button type="button" role="tab" data-page="3" aria-selected="false">3 · Leakage &amp; discounts</button>
+            </div>
+          </div>
+          <div class="dpage on" data-page="1" role="tabpanel">
+            <div class="pk">
+              <div><small>Realized revenue</small><b>2.99M</b><em>Jan 2024 to Jun 2026</em></div>
+              <div><small>Avg monthly revenue, before Feb 2026</small><b>105K</b><em>flat through 2024–2025</em></div>
+              <div><small>Avg monthly revenue, since Feb 2026</small><b>71K</b><em class="bad">down 32%</em></div>
+              <div><small>Average order value</small><b>70</b><em>unchanged after the drop</em></div>
+            </div>
+            <div class="pg">
+              <div class="pc"><small>Monthly realized revenue</small><div class="fig"><svg data-chart="monthly" role="img" aria-label="Monthly revenue near 105K until January 2026, then about 71K"></svg></div></div>
+              <div class="pc"><small>Daily revenue vs average, by weekday (2024–2025)</small><div class="vb" data-chart="weekday"></div><span class="cap">Weekends bring in 10–13% more than average.</span></div>
+            </div>
+          </div>
+          <div class="dpage" data-page="2" role="tabpanel">
+            <div class="pk">
+              <div><small>Electronics share of revenue</small><b>51%</b><em>from 36% of orders</em></div>
+              <div><small>Top 10 products</small><b>71%</b><em>of revenue</em></div>
+              <div><small>Champions</small><b>22% → 32%</b><em>of buyers → of revenue</em></div>
+              <div><small>Buyers</small><b>9,858</b><em>98.6% of registered customers</em></div>
+            </div>
+            <div class="pg">
+              <div class="pc"><small>Share of orders vs share of revenue, by category</small><div data-chart="cat"></div></div>
+              <div class="pc"><small>Top products by realized revenue</small><div data-chart="top"></div></div>
+            </div>
+            <div class="pc"><small>Share of buyers vs share of revenue, by behaviour group (RFM)</small><div data-chart="rfm" class="two"></div></div>
+          </div>
+          <div class="dpage" data-page="3" role="tabpanel">
+            <div class="pk">
+              <div><small>Potential revenue lost</small><b>504K</b><em class="bad">14.4% of 3.50M</em></div>
+              <div><small>Refunds possibly owed</small><b>3,711</b><em class="bad">orders, worth 268K</em></div>
+              <div><small>Orders discounted</small><b>65%</b><em>of realized orders</em></div>
+              <div><small>Discount given away</small><b>246K</b><em class="bad">with no extra units sold</em></div>
+            </div>
+            <div class="pg">
+              <div class="pc"><small>Monthly leakage rate (% of potential revenue)</small><div class="fig"><svg data-chart="leak" role="img" aria-label="Monthly leakage rate between 11% and 18%, stable over time"></svg></div></div>
+              <div class="pc"><small>Where revenue is lost</small><div data-chart="leaktype"></div></div>
+            </div>
+            <div class="pc"><small>Discount level: units per order stay flat while revenue per order falls</small><div data-chart="disc" class="disc"></div></div>
+          </div>
+        </div>
+        <p class="note">Built from the project's cleaned data (Jan 2024 to Jun 2026).</p>
+        <div class="pfoot"><span>You receive the dashboard file connected to your exports, so it updates when you add new data.</span><div class="reflinks"><a href="files/sales-dashboard.pdf">Dashboard (PDF)</a><a href="https://github.com/celynhs/Insurance-Analysis/blob/main/Insurance_Dashboard.pdf">Power BI dashboard (Insurance Analysis - PDF)</a><a data-live="dashBiz" href="https://datastudio.google.com/reporting/f82aa9d6-b59f-4dd6-bf98-dce19a5d0149">Live dashboard (HR analytics)</a></div></div>
+      </article>
+
+      <article class="panel spot loom rv" id="biz-video" data-loom="biz">
+        <div><span class="play" aria-hidden="true"></span><div><h4>Video walkthrough</h4><p style="margin:0;color:var(--soft)">A 2-minute Loom video of this analysis, from the messy export to the dashboard.</p></div></div>
+        <a class="btn ghost" data-loom-link href="#">Watch on Loom</a>
+      </article>
+    </div>
+  </div>
+
+  <div class="sub" id="biz-projects">
+    <div class="subhead rv"><h3>Projects I've worked on</h3><p>Personal analysis projects, plus professional research work.</p></div>
+    <div class="rows">
+      <a class="row rv" href="https://github.com/celynhs/Sales-Analysis"><b>E-commerce sales analysis</b><span>50,000 orders cleaned and reconciled. Revenue, product mix, losses, customer value and discounting</span><em>View on GitHub</em></a>
+      <a class="row rv" href="https://github.com/celynhs/HR-Analytics"><b>HR analytics</b><span>SQL reporting on turnover and pay, plus an attrition-risk model in Python</span><em>View on GitHub</em></a>
+      <a class="row rv" href="https://github.com/celynhs/Insurance-Analysis"><b>Motor insurance pricing</b><span>Risk pricing for 678,013 policies, with a Power BI dashboard (Power Query, DAX, star schema)</span><em>View on GitHub</em></a>
+      <div class="row rv"><b>Market research and feasibility</b><span>Professional studies covering demand, pricing and the business case for new products and programmes</span><em></em></div>
+    </div>
+  </div>
+
+  <div class="deal" id="biz-contact">
+    <div class="up rv">
+      <h3>Order through Upwork</h3>
+      <p>A fixed-price package: you see the cost upfront, and Upwork holds your payment until the work is done.</p>
+      <a class="btn light mag side" href="https://www.upwork.com/services/product/development-it-a-business-dashboard-and-clear-insights-from-your-excel-or-csv-data-2118219039107704660?ref=project_share">View the business package <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a>
+    </div>
+    <div class="me spot rv" style="--d:.08s">
+      <h3>Or talk to me directly</h3>
+      <p>Prefer to agree a custom scope? Get in touch.</p>
+      <dl><dt>Email</dt><dd><a href="mailto:celinhelsa28@gmail.com">celinhelsa28@gmail.com</a></dd><dt>Phone</dt><dd data-phone></dd></dl>
+      <a class="btn wa mag" data-wa href="#">Message me on WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band chapter" id="contact"><div class="wrap">
+  <div class="kicker rv">Contact</div>
+  <h2 class="rv">Let's talk about your data.</h2>
+  <p class="lead rv">Order a fixed-price package on Upwork, or contact me directly to agree a custom scope.</p>
+  <div class="deal" style="margin-top:40px">
+    <div class="up rv">
+      <h3>Upwork packages</h3>
+      <p>See the cost upfront, and Upwork holds your payment until the work is done.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn light mag side" href="https://www.upwork.com/services/product/development-it-a-kobotoolbox-survey-with-validation-and-an-m-e-dashboard-2117463321510588406?ref=project_share">NGO package</a>
+        <a class="btn light mag side" href="https://www.upwork.com/services/product/development-it-a-business-dashboard-and-clear-insights-from-your-excel-or-csv-data-2118219039107704660?ref=project_share">Business package</a>
+      </div>
+    </div>
+    <div class="me spot rv" style="--d:.08s">
+      <h3>Contact me directly</h3>
+      <dl><dt>Email</dt><dd><a href="mailto:celinhelsa28@gmail.com">celinhelsa28@gmail.com</a></dd><dt>Phone</dt><dd data-phone></dd><dt>GitHub</dt><dd><a href="https://github.com/celynhs/Analytics-Portfolio">github.com/celynhs/Analytics-Portfolio</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jocelin-helsa-418092264">jocelin-helsa</a></dd></dl>
+      <a class="btn wa mag" data-wa href="#">Message me on WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="dock" id="dock" role="region" aria-label="Quiz shortcut">
+  <span class="dd" aria-hidden="true"></span><span class="dt">Not sure which service fits?</span>
+  <a class="btn primary" href="#quiz">Take the 2-question quiz</a>
+  <button class="x" type="button" id="dockX" aria-label="Hide this shortcut">&times;</button>
+</div>
+
+<footer><div class="wrap">
+  <span>Jocelin Helsa · Data analyst · celinhelsa28@gmail.com</span>
+  <a href="#top">Back to top</a>
+</div></footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
