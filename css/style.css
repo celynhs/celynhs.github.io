@@ -336,3 +336,6 @@ footer a{color:var(--ink)}
 .dr em{font-style:normal;font-size:12px;font-variant-numeric:tabular-nums;color:var(--soft)}
 .hb{grid-template-columns:minmax(0,1fr) auto}
 @media (max-width:720px){.dpage .pg{grid-template-columns:1fr}.two{grid-template-columns:1fr}.pb{grid-template-columns:90px minmax(0,1fr)}.ptop .seg{width:100%}}
+
+/* mobile step tabs: keep each tab its full width, badge inline */
+@media (max-width:960px){.rail ol{scrollbar-width:none;-webkit-overflow-scrolling:touch}.rail ol::-webkit-scrollbar{display:none}.rail li{flex:none}.rail li a{gap:6px}.rail li a.match::after{margin-left:4px}}
